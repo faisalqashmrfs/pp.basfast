@@ -1,0 +1,297 @@
+/* أنماط ImageUpload المحدثة */
+
+.image-upload-wrapper {
+  margin: 1rem 0;
+}
+
+.upload-label {
+  margin-bottom: 0.75rem;
+}
+
+.upload-description {
+  color: #6b7280;
+  font-size: 0.9rem;
+  margin-top: 0.25rem;
+}
+
+.required-star {
+  color: #ef4444;
+}
+
+/* منطقة الرفع */
+.upload-area {
+  border: 2px dashed #d1d5db;
+  border-radius: 1rem;
+  padding: 2.5rem 2rem;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  background: #f9fafb;
+  position: relative;
+  overflow: hidden;
+}
+
+.upload-area:hover {
+  border-color: #3b82f6;
+  background: #f0f7ff;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.1);
+}
+
+.upload-area.dragover {
+  border-color: #3b82f6;
+  background: #e0f2fe;
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0% { border-color: #3b82f6; }
+  50% { border-color: #60a5fa; }
+  100% { border-color: #3b82f6; }
+}
+
+.upload-icon {
+  color: #9ca3af;
+  margin-bottom: 1.5rem;
+  transition: all 0.3s;
+}
+
+.upload-area:hover .upload-icon {
+  color: #3b82f6;
+  transform: scale(1.1);
+}
+
+.upload-content {
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.upload-text {
+  color: #4b5563;
+  margin-bottom: 1rem;
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+
+.upload-link {
+  color: #3b82f6;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+.upload-or {
+  color: #6b7280;
+}
+
+.upload-details {
+  background: rgba(255, 255, 255, 0.8);
+  padding: 1rem;
+  border-radius: 0.5rem;
+  margin-top: 1rem;
+}
+
+.upload-hint {
+  color: #6b7280;
+  font-size: 0.85rem;
+  margin: 0.25rem 0;
+}
+
+.upload-hint strong {
+  color: #374151;
+  font-weight: 600;
+}
+
+/* معاينة الملفات */
+.file-preview-wrapper {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 1rem;
+  padding: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.file-preview {
+  margin-bottom: 1.5rem;
+}
+
+/* معاينة الصور */
+.image-preview {
+  position: relative;
+  width: 100%;
+  max-width: 300px;
+  margin: 0 auto;
+  border-radius: 0.75rem;
+  overflow: hidden;
+  border: 1px solid #e5e7eb;
+}
+
+.image-preview img {
+  width: 100%;
+  height: auto;
+  display: block;
+  transition: transform 0.3s;
+}
+
+.image-preview:hover img {
+  transform: scale(1.02);
+}
+
+.preview-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.image-preview:hover .preview-overlay {
+  opacity: 1;
+}
+
+.preview-text {
+  color: white;
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+/* معاينة PDF */
+.pdf-preview {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  background: #fef2f2;
+  border-radius: 0.75rem;
+  border: 1px solid #fecaca;
+}
+
+.file-icon.pdf {
+  flex-shrink: 0;
+}
+
+.pdf-info {
+  flex: 1;
+}
+
+.pdf-name {
+  color: #7f1d1d;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+  word-break: break-all;
+}
+
+.pdf-size {
+  color: #b91c1c;
+  font-size: 0.85rem;
+}
+
+/* معلومات الملف */
+.file-info {
+  background: #f8fafc;
+  border-radius: 0.75rem;
+  padding: 1.25rem;
+  margin-bottom: 1.5rem;
+  border: 1px solid #e2e8f0;
+}
+
+.info-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.info-item:last-child {
+  border-bottom: none;
+}
+
+.info-label {
+  color: #64748b;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.info-value {
+  color: #1e293b;
+  font-weight: 500;
+  max-width: 60%;
+  word-break: break-all;
+  text-align: left;
+}
+
+/* أزرار التحكم */
+.file-actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.btn-change-file,
+.btn-remove-file {
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.625rem;
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: all 0.2s;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-width: 140px;
+}
+
+.btn-change-file {
+  background: #3b82f6;
+  color: white;
+}
+
+.btn-change-file:hover {
+  background: #2563eb;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.2);
+}
+
+.btn-remove-file {
+  background: #f3f4f6;
+  color: #374151;
+  border: 1px solid #d1d5db;
+}
+
+.btn-remove-file:hover {
+  background: #e5e7eb;
+  color: #dc2626;
+}
+
+/* تحسينات للموبايل */
+@media (max-width: 640px) {
+  .upload-area {
+    padding: 1.5rem 1rem;
+  }
+  
+  .file-actions {
+    flex-direction: column;
+  }
+  
+  .btn-change-file,
+  .btn-remove-file {
+    width: 100%;
+  }
+  
+  .info-item {
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+  
+  .info-value {
+    max-width: 100%;
+    text-align: right;
+  }
+}

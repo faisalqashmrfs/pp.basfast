@@ -1,0 +1,9 @@
+{
+  "name": "BasFast",
+  "short_name": "BasFast",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#4F46E5",
+  "icons": []
+}

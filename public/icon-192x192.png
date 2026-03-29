@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>إنشاء أيقونات BasFast</title>
+</head>
+<body>
+  <h1>أنشئ الأيقونات واضغط على كل زر لتحميلها</h1>
+  
+  <canvas id="canvas" width="512" height="512" style="border:1px solid #ccc; margin:20px;"></canvas>
+  
+  <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+    <button onclick="createIcon(72)">إنشاء 72×72</button>
+    <button onclick="createIcon(96)">إنشاء 96×96</button>
+    <button onclick="createIcon(128)">إنشاء 128×128</button>
+    <button onclick="createIcon(144)">إنشاء 144×144</button>
+    <button onclick="createIcon(152)">إنشاء 152×152</button>
+    <button onclick="createIcon(192)">إنشاء 192×192</button>
+    <button onclick="createIcon(384)">إنشاء 384×384</button>
+    <button onclick="createIcon(512)">إنشاء 512×512</button>
+  </div>
+  
+  <script>
+    const canvas = document.getElementById('canvas');
+    const ctx = canvas.getContext('2d');
+    
+    // رسم الأيقونة
+    function drawIcon(size) {
+      ctx.clearRect(0, 0, size, size);
+      
+      // خلفية مستديرة
+      ctx.fillStyle = '#4F46E5';
+      ctx.beginPath();
+      ctx.roundRect(0, 0, size, size, size * 0.2);
+      ctx.fill();
+      
+      // حرف B
+      ctx.fillStyle = '#FFFFFF';
+      ctx.font = `bold ${size * 0.3}px Arial`;
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      ctx.fillText('B', size * 0.35, size * 0.5);
+      
+      // حرف F
+      ctx.fillText('F', size * 0.65, size * 0.5);
+      
+      // إطار
+      ctx.strokeStyle = '#FFFFFF';
+      ctx.lineWidth = 2;
+      ctx.strokeRect(size * 0.05, size * 0.05, size * 0.9, size * 0.9);
+    }
+    
+    // إنشاء أيقونة بحجم محدد
+    function createIcon(size) {
+      // إنشاء canvas جديد بالحجم المطلوب
+      const tempCanvas = document.createElement('canvas');
+      tempCanvas.width = size;
+      tempCanvas.height = size;
+      const tempCtx = tempCanvas.getContext('2d');
+      
+      // رسم الخلفية
+      tempCtx.fillStyle = '#4F46E5';
+      tempCtx.beginPath();
+      tempCtx.roundRect(0, 0, size, size, size * 0.2);
+      tempCtx.fill();
+      
+      // رسم الحروف
+      tempCtx.fillStyle = '#FFFFFF';
+      tempCtx.font = `bold ${size * 0.3}px Arial`;
+      tempCtx.textAlign = 'center';
+      tempCtx.textBaseline = 'middle';
+      tempCtx.fillText('B', size * 0.35, size * 0.5);
+      tempCtx.fillText('F', size * 0.65, size * 0.5);
+      
+      // تحميل الملف
+      const link = document.createElement('a');
+      link.download = `icon-${size}x${size}.png`;
+      link.href = tempCanvas.toDataURL('image/png');
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+      
+      console.log(`تم إنشاء icon-${size}x${size}.png`);
+    }
+    
+    // رسم الأيقونة الرئيسية
+    drawIcon(512);
+  </script>
+</body>
+</html>

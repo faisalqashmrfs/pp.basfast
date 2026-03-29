@@ -1,0 +1,12 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <!-- خلفية أرجوانية -->
+  <rect width="512" height="512" rx="100" fill="#4F46E5"/>
+  
+  <!-- حرف B -->
+  <path d="M150 150 C150 100, 200 80, 250 100 C300 120, 320 180, 300 230 C280 280, 220 300, 180 280 C140 260, 130 200, 150 150" 
+        fill="#FFFFFF" stroke="#FFFFFF" stroke-width="10"/>
+  
+  <!-- حرف F -->
+  <path d="M300 120 L300 280 M300 120 L380 120 M300 200 L360 200" 
+        stroke="#FFFFFF" stroke-width="20" stroke-linecap="round" fill="none"/>
+</svg>

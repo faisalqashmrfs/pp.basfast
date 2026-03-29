@@ -1,0 +1,135 @@
+.terms-page {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  font-family: system-ui, -apple-system, sans-serif;
+  text-align: right;
+  direction: rtl;
+  line-height: 1.6;
+}
+
+.terms-page h1 {
+  color: #1e40af;
+  text-align: center;
+  margin-bottom: 10px;
+  padding-bottom: 15px;
+  border-bottom: 2px solid #3b82f6;
+}
+
+.update-date {
+  text-align: center;
+  color: #6b7280;
+  margin-bottom: 40px;
+  font-size: 0.9em;
+}
+
+.content {
+  margin-bottom: 40px;
+}
+
+.content section {
+  margin-bottom: 50px;
+  background: white;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.content section h2 {
+  color: #1e40af;
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.content section h3 {
+  color: #374151;
+  margin: 25px 0 15px 0;
+}
+
+.content section p {
+  color: #4b5563;
+  margin-bottom: 15px;
+  text-align: justify;
+}
+
+.content section strong {
+  color: #1f2937;
+  font-weight: 600;
+}
+
+.content section ul,
+.content section ol {
+  margin: 15px 0 15px 20px;
+  padding-right: 20px;
+}
+
+.content section li {
+  color: #4b5563;
+  margin-bottom: 8px;
+  padding-right: 10px;
+}
+
+.content section ul li {
+  list-style-type: disc;
+}
+
+.content section ol li {
+  list-style-type: decimal;
+}
+
+.acceptance {
+  background: #f0f9ff;
+  border: 1px solid #3b82f6;
+  border-radius: 8px;
+  padding: 25px;
+  text-align: center;
+  margin-top: 30px;
+}
+
+.acceptance p {
+  color: #1e40af;
+  font-weight: 600;
+  margin: 0;
+  font-size: 1.1em;
+}
+
+/* تحسين التصميم للشاشات الصغيرة */
+@media (max-width: 768px) {
+  .terms-page {
+    padding: 20px 15px;
+  }
+  
+  .content section {
+    padding: 20px;
+  }
+  
+  .terms-page h1 {
+    font-size: 1.5em;
+  }
+  
+  .content section h2 {
+    font-size: 1.3em;
+  }
+  
+  .content section h3 {
+    font-size: 1.1em;
+  }
+}
+
+/* طباعة */
+@media print {
+  .terms-page {
+    padding: 0;
+  }
+  
+  .content section {
+    box-shadow: none;
+    border: 1px solid #ddd;
+    page-break-inside: avoid;
+  }
+  
+  .acceptance {
+    border: 2px solid #000;
+  }
+}

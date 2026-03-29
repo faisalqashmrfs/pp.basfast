@@ -1,0 +1,108 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@100;200;300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+body
+{
+  overflow-x: hidden;
+}
+
+*
+{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "IBM Plex Sans Arabic", sans-serif;
+}
+
+.Body-of-app
+{
+  max-width: 992px;
+  margin: 0 auto;
+}
+
+.box-of-app
+{
+  background-color: rgb(255, 255, 255);
+  min-height: 100vh;
+  padding: 10px ;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.box-of-app::after
+{
+  content: "";
+  position: absolute;
+  background: linear-gradient(to right , #262D60 , black);
+  height: 100%;
+  width: calc((100vw - 992px)/2);
+  top: 0;
+  right: 0;
+  transform: translateX(calc((100vw - 992px)/2));
+}
+
+.box-of-app::before
+{
+  content: "";
+  position: absolute;
+  background: linear-gradient(to left , #262D60 , black);
+  height: 100%;
+  width: calc((100vw - 992px)/2);
+  top: 0;
+  left: 0;
+  transform: translateX(calc(-1 * (100vw - 992px) / 2));
+}
+
+.Navbargeneral
+{
+    width: 100%;
+    height: 120px;
+    /* background-color: #262D60; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.Navbargeneral .LogoImG
+{
+    width: 100px;
+}
+.GeneralBoutonClass
+{
+    background-color: #262D60;
+    color: #fff;
+    width: 313px;
+    height: 60px;
+    border-radius: 10px;
+    font-size: 18px;
+    margin: 0 auto 30px auto;
+    cursor: pointer;
+    text-align: center;
+}
+
+/* Skeleton Loading */
+.skeleton {
+  background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+  background-size: 200% 100%;
+  animation: loading 1.5s infinite;
+  border-radius: 4px;
+}
+
+@keyframes loading {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+

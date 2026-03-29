@@ -1,0 +1,300 @@
+.Operations
+{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    justify-content: space-between;
+    overflow-y: hidden;
+}
+
+.Operations .Operationstitle
+{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    flex-direction: row-reverse;
+    padding: 20px 10px;
+}
+.Operations .Operationstitle h2
+{
+    color: #34435B;
+    font-size: 20px;
+    font-weight: 700;
+}
+.Operations .Operationstitle button
+{
+    background-color: #fff;
+    color: #34435B;
+    font-size: 20px;
+    font-weight: 700;
+    border-radius: 67px;
+    border: 1px solid #E4E5E9;
+    padding: 8px 12px;
+}
+.Operations .Operationsbox
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.Operations .Operationsbox .Operation
+{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 10px;
+    border-bottom: 1px solid #E4E5E9;
+    cursor: pointer;
+}
+.Operations .Operationsbox .Operation .Operation-info
+{
+    display: flex;
+    gap: 10px;
+}
+.Operations .Operationsbox .Operation .Operation-info div
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.Operations .Operationsbox .Operation .Operation-info .type
+{
+    font-weight: 500;
+}
+.Operations .Operationsbox .Operation .Operation-info .date
+{
+    font-weight: 400;
+    color: #2C3A4B;
+    font-size: 12px;
+}
+
+.Operationsinfopopup
+{
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50% , -50%);
+    width: 40%;
+    height: 420px;
+    background-color: white;
+    box-shadow: 0px 0px 15px 1px rgba(212, 212, 212, 0.822);
+    border-radius: 20px;
+
+    padding: 20px;
+    transition: .3s;
+}
+
+.Operationsinfopopupoff
+{
+    display: none;
+    position: absolute;
+    bottom: 0px;
+    left: 50%;
+    transform: translate(-50% , 400px);
+    width: 90%;
+    height: 400px;
+    background-color: white;
+    box-shadow: 0px 0px 15px 1px rgba(212, 212, 212, 0.822);
+    border-radius: 20px;
+    padding: 20px;
+    transition: .3s;
+}
+
+.Operationinformation {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 0px 30px;
+
+}
+.Operationinformation .coins
+{
+    display: flex;width: 100%;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #ECF6F8;
+    padding: 0 20px;
+    border-radius: 15px;
+}
+.Operationinformation .detailse1 , .Operationinformation .detailse2 , .Operationinformation .detailse3 , .Operationinformation .detailse4 , .Operationinformation .detailse5
+{
+    display: flex;width: 100%;
+    justify-content: space-between;
+    align-items: center;
+    margin: 10px 0;
+    padding-bottom: 5px;
+    border-bottom: 2px dashed rgba(177, 177, 177, 0.589);
+}
+
+@media(max-width:500px)
+{
+    .Operationsinfopopup
+    {
+        width: 99%;
+    }
+    .Operationinformation
+    {
+        padding: 0px;
+    }
+}
+
+/* Filter Popup Styles */
+.filter-popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.filter-popup.active {
+  display: flex;
+}
+
+.filter-popup-content {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  width: 90%;
+  max-width: 500px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.filter-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #eee;
+}
+
+.filter-header h3 {
+  margin: 0;
+  color: #333;
+  font-size: 20px;
+}
+
+.close-btn {
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  color: #666;
+  padding: 0;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+}
+
+.close-btn:hover {
+  background-color: #f5f5f5;
+  color: #333;
+}
+
+.filter-group {
+  margin-bottom: 20px;
+}
+
+.filter-group label {
+  display: block;
+  margin-bottom: 8px;
+  color: #555;
+  font-weight: 500;
+}
+
+.filter-group input,
+.filter-group select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: border-color 0.3s;
+}
+
+.filter-group input:focus,
+.filter-group select:focus {
+  outline: none;
+  border-color: #4FA55C;
+}
+
+.filter-footer {
+  display: flex;
+  gap: 12px;
+  margin-top: 24px;
+  padding-top: 16px;
+  border-top: 1px solid #eee;
+}
+
+.apply-btn,
+.clear-btn {
+  flex: 1;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.apply-btn {
+  background-color: #4FA55C;
+  color: white;
+}
+
+.apply-btn:hover {
+  background-color: #3d8c48;
+}
+
+.clear-btn {
+  background-color: #f5f5f5;
+  color: #666;
+}
+
+.clear-btn:hover {
+  background-color: #e0e0e0;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1180px) {
+  .Operationsinfopopup {
+    width: 70%;
+  }
+}
+
+@media (max-width: 660px) {
+  .Operationsinfopopup {
+    width: 95%;
+  }
+}
+
+@media (max-width: 460px) {
+  .Operationsinfopopup {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 768px) {
+  .filter-popup-content {
+    width: 95%;
+    padding: 20px;
+    margin: 10px;
+  }
+  
+  .filter-footer {
+    flex-direction: column;
+  }
+}

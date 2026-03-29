@@ -1,0 +1,83 @@
+.Acountspesefec
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 90%;
+    margin: 0 auto;
+    flex-direction: column;
+    border-bottom: 1px solid rgb(199, 199, 199);
+    padding: 10px;
+    color: #34435B;
+
+}
+.Acountspesefec p
+{
+    font-weight: 700;
+    font-size: 32px;
+}
+.Acountspesefec span
+{
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.Acountspesefecopirations
+{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+    border-bottom: 1px solid rgb(199, 199, 199);
+    margin: 0 auto;
+    padding: 20px 0;
+}
+.Acountspesefecopirations p
+{
+    font-size: 20px;
+    color: #34435B;
+    font-weight: 700;
+}
+.Acountspesefecopirations img
+{
+    cursor: pointer;
+}
+.Operationsbox
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 92%;
+    margin: 0 auto;
+}
+.Operationsbox .Operation
+{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 10px;
+    border-bottom: 1px solid #E4E5E9;
+    cursor: pointer;
+}
+.Operationsbox .Operation .Operation-info
+{
+    display: flex;
+    gap: 10px;
+}
+.Operationsbox .Operation .Operation-info div
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.Operationsbox .Operation .Operation-info .type
+{
+    font-weight: 500;
+}
+.Operationsbox .Operation .Operation-info .date
+{
+    font-weight: 400;
+    color: #2C3A4B;
+    font-size: 12px;
+}

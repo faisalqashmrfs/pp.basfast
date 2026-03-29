@@ -1,0 +1,70 @@
+.acounts-section
+{
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+    flex-direction: column;
+    padding: 20px 10px;
+}
+.acounts-section .scroll-controler
+{
+    width: 100%;
+}
+.acounts-section .acounts-boxs
+{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width:100%;
+}
+.acounts-section h2
+{
+    font-size: 20px;
+    font-weight: 700;
+    color: #34435B;
+    margin-bottom: 20px;
+}
+.acounts-section .acounts-boxs .acounts-box
+{
+    width: 214px;
+    height: 169px;
+    border-radius: 16px;
+    border: 2px solid #ECF6F8;
+    padding: 8px;
+    display: flex;
+    align-items: flex-end;
+    flex-direction: column;
+    justify-content: space-between;
+    color: #34435B;
+    font-size: 18px;
+    font-weight: 700;
+    box-shadow: 0px 0px 10px .5px rgba(201, 159, 159, 0.425);
+    cursor: pointer; 
+}
+.acounts-section .acounts-boxs .acounts-box img
+{
+    align-self: flex-start;
+    width: 86px;
+}
+
+
+@media(max-width:500px)
+{
+    .acounts-section .scroll-controler
+    {
+        overflow-x: scroll; 
+        -ms-overflow-style: none; 
+        scrollbar-width: none; 
+    }
+    .acounts-section .scroll-controler::-webkit-scrollbar {
+        display: none;
+    }
+    .acounts-section .acounts-boxs
+    {
+        width: 350px;
+    }
+    .acounts-section .acounts-boxs .acounts-box
+    {
+        width: 164px;
+    }
+}
